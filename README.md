@@ -8,7 +8,7 @@
 
 Hi, I'm **Yashwant Mandal**. I build practical software across Android, desktop utilities, web apps, and applied AI.
 
-[Portfolio &amp; Resume](https://yashwantmandal26.github.io/) · [LinkedIn](https://www.linkedin.com/in/yashwant-mandal-32a593368/) · [Email](mailto:yashwantmandal26@gmail.com) · [Live App](https://websiteorganiser2.web.app)
+[Portfolio &amp; Resume](https://yashwantmandal26.github.io/) · [LinkedIn](https://www.linkedin.com/in/yashwant-mandal-32a593368/) · [Email](mailto:yashwantmandal07@gmail.com) · [Live App](https://websiteorganiser2.web.app)
 
 </div>
 
