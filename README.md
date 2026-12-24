@@ -6,7 +6,7 @@
 
 `Yashwant Mandal 07` · `@yashwantmandal26`
 
-Hi, I'm **Yashwant Mandal** (also known online as **Yashwant Mandal 07** / **yashwantmandal26**). I build practical software across Android, desktop utilities, web apps, and applied AI.
+Hi, I'm **Yashwant Mandal**. I build practical software across Android, desktop utilities, web apps, and applied AI.
 
 [Portfolio](https://yashwantmandal26.github.io/) · [Resume](https://yashwantmandal26.github.io/MyResume/) · [LinkedIn](https://www.linkedin.com/in/yashwant-mandal-32a593368/) · [Email](mailto:yashwantmandal26@gmail.com) · [Live App](https://websiteorganiser2.web.app)
 
