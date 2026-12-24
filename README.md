@@ -8,7 +8,7 @@
 
 Hi, I'm **Yashwant Mandal**. I build practical software across Android, desktop utilities, web apps, and applied AI.
 
-[Portfolio](https://yashwantmandal26.github.io/) · [Resume](https://yashwantmandal26.github.io/MyResume/) · [LinkedIn](https://www.linkedin.com/in/yashwant-mandal-32a593368/) · [Email](mailto:yashwantmandal26@gmail.com) · [Live App](https://websiteorganiser2.web.app)
+[Portfolio &amp; Resume](https://yashwantmandal26.github.io/) · [LinkedIn](https://www.linkedin.com/in/yashwant-mandal-32a593368/) · [Email](mailto:yashwantmandal26@gmail.com) · [Live App](https://websiteorganiser2.web.app)
 
 </div>
 
@@ -40,8 +40,7 @@ Kotlin - Python - Java - TypeScript - JavaScript - SQL - Android Jetpack - Jetpa
 
 Browse the repositories below for experiments, research work, and utility projects. The pinned section highlights the projects I am actively presenting.
 
-- **Portfolio Hub:** [yashwantmandal26.github.io](https://yashwantmandal26.github.io/)
-- **Interactive Resume:** [yashwantmandal26.github.io/MyResume](https://yashwantmandal26.github.io/MyResume/)
+- **Portfolio & Resume:** [yashwantmandal26.github.io](https://yashwantmandal26.github.io/)
 - **LinkedIn:** [linkedin.com/in/yashwant-mandal-32a593368](https://www.linkedin.com/in/yashwant-mandal-32a593368/)
 
 <div align="center">
